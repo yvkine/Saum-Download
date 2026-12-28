@@ -1,6 +1,6 @@
 # Saum
 
-Saum gibt Windows 11 ein Aussehen und eine Bedienung wie macOS: Dock, obere Leiste, Launchpad, Spotlight, Mission Control, Kontrollzentrum, Widgets und mehr. Alles steckt in einer einzigen Datei.
+Saum gibt Windows 11 ein Aussehen und eine Bedienung wie macOS: Dock, obere Leiste, Launchpad, Spotlight, Mission Control, Stage Manager, Kontrollzentrum, Widgets und mehr. Alles steckt in einer einzigen Datei.
 
 ## Installieren
 
