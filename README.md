@@ -5,7 +5,7 @@
 # Saum
 
 **Windows 11, das aussieht und sich anfühlt wie macOS.**<br>
-Dock, Launchpad, Spotlight, Widgets und mehr in einer einzigen Datei.
+Dock, Launchpad, Spotlight, Widgets und mehr in einer einzigen Datei. Oder ganz anders, wenn du willst.
 
 <a href="https://github.com/yvkine/Saum-Download/releases/latest/download/Saum2.exe"><img src="bilder/knopf.webp" width="250" alt="Saum herunterladen"></a>
 
@@ -34,6 +34,23 @@ Programme und Dateien finden, rechnen, Währungen umrechnen, Timer stellen und d
 <td width="50%" valign="top"><img src="bilder/kontrollzentrum.webp" alt="Kontrollzentrum mit Netzwerk, Bluetooth, Musik, Helligkeit und Ton"><br><b>Kontrollzentrum</b><br>Netzwerk, Bluetooth, Fokus, Helligkeit, Ton und Musik an einem Ort.</td>
 </tr>
 </table>
+
+### Dein Stil
+
+Zehn fertige Stile ändern Dock, Leiste, Symbole und Farben mit einem Klick. Danach stellst du alles einzeln ein, sicherst deinen eigenen Stil und schickst ihn Freunden als kurzen Text.
+
+<img src="bilder/stile.webp" alt="Sechs Stile: iOS, Glas, Getönt, Neon, Seitlich und Papier">
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="bilder/insel.webp" alt="Dynamic Island klein mit Timer, mit Lautstärke und groß mit Musik"><br><b>Dynamic Island</b><br>Musik, Timer, Fokuszeit und Lautstärke oben in der Mitte. Du schaltest sie in den Einstellungen unter „Obere Leiste“ ein.</td>
+<td width="50%" valign="top"><img src="bilder/mediathek.webp" alt="App-Mediathek mit den Gruppen Produktivität, Kreativität und Sonstige"><br><b>App-Mediathek</b><br>Das Launchpad ordnet deine Apps auf Wunsch von selbst nach Kategorien.</td>
+</tr>
+</table>
+
+- **Symbole** in fünf Formen und fünf Färbungen, dazu eigene Bilder für einzelne Apps
+- **Dock** unten, links oder rechts: schwebend, am Rand, über die volle Breite oder ohne Fläche
+- **Einstellungen** in eine Datei sichern und auf einem anderen PC laden
 
 **Außerdem dabei:**
 
